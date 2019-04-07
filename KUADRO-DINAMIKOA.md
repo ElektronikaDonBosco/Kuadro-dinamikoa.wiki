@@ -39,7 +39,7 @@ Honen Ondoren,  Circuitcam programan sartu eta LPKF imprimagailuan imprimitu gen
 </p>
 <p align="center"> 4. Elikatze plaka imprimatuta
 
-Bi plaka hauek soldatzean arduino programa egiten hasi ginen eta aldi berean serboak leku finko batean jartzeko aluminiozko txasis bat eraiki genuen.
+Bi plaka hauek soldatzean [arduino programa]( https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Arduino/kuadro_dinamikoa.ino) egiten hasi ginen eta aldi berean serboak leku finko batean jartzeko aluminiozko txasis bat eraiki genuen.
 
 <p align="center">
   <img width="300" height="400" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%205.PNG">
@@ -96,7 +96,7 @@ Azkenik, koadroak, ezker eta eskubi aldean bi sentsore ditu txertatuta. Hauek, b
 
 ## MARTXAN JARTZEA ETA DOIKETAK
 
-Lehenengo ATMega txipa arduinoarekin konektatu eta programa kargatuko dugu.
+Lehenengo ATMega txipa arduinoarekin konektatu eta [programa]( https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Arduino/kuadro_dinamikoa.ino) kargatuko dugu.
 
 Ondoren, ATMega txipa, ATMegarako egin dugun plakan txertatuko dugu.
 
@@ -142,4 +142,3 @@ M.O. | Hardware & Software | 90 | 8€ | 720€
 ATmegaren konexioak begiratzeko erabili genuen web-a
 
 PCA konexioak jakiteko erabili dugun web-a
-
